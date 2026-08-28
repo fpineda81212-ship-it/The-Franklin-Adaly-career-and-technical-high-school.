@@ -1,0 +1,1 @@
+# The-Franklin-Adaly-career-and-technical-high-school.
